@@ -1,0 +1,35 @@
+[project]
+name = "pythonproject"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.3",
+    "pandas-stubs~=3.0.5",
+    "python-dateutil>=2.9",
+    "tzdata; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+data = [
+    "yfinance>=1.7",
+    "pyarrow>=25.0",
+]
+
+modeling = [
+    "torch",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "pandas-stubs==3.0.5.260730",
+]
