@@ -1,0 +1,4624 @@
+{
+  "generated_at": "2026-12-20T18:18:57+00:00",
+  "requested_start": "2015-01-01",
+  "price_directory": "data/prices",
+  "tickers_count": 230,
+  "tickers": {
+    "AC.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "AI.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "AIR.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "MT.AS": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "CS.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "BNP.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "EN.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "BVI.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "CAP.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "CA.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ACA.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "BN.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "DSY.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "FGR.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ENGI.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "EL.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ERF.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ENX.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "RMS.PA": {
+      "indexes": [
+        "CAC 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "KER.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "OR.PA": {
+      "indexes": [
+        "CAC 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "LR.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "MC.PA": {
+      "indexes": [
+        "CAC 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ML.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ORA.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "RI.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "PUB.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "RNO.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "SAF.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "SGO.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "SAN.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "SU.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "GLE.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "STLAP.PA": {
+      "indexes": [
+        "CAC 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "STMPA.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "HO.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "TTE.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "URW.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2023-04-14",
+      "last_date": "2026-12-18",
+      "rows": 942,
+      "expected_sessions": 942,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "VIE.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "DG.PA": {
+      "indexes": [
+        "CAC 40",
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ADP.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ADYEN.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2018-06-13",
+      "last_date": "2026-12-18",
+      "rows": 2183,
+      "expected_sessions": 2183,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "AGN.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "A5G.IR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3044,
+      "missing_sessions": 2,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2019-05-06",
+          "end": "2019-05-06",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-03",
+          "end": "2019-06-03",
+          "sessions": 1
+        }
+      ],
+      "summary": "2 gap(s), 2 missing session(s), longest 1 session(s) from 2019-05-06 to 2019-05-06"
+    },
+    "AKRBP.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "AKZA.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "AD.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ARGX.BR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ASM.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ASML.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ASRNL.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2016-06-10",
+      "last_date": "2026-12-18",
+      "rows": 2696,
+      "expected_sessions": 2696,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BIRG.IR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3044,
+      "missing_sessions": 2,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2019-05-06",
+          "end": "2019-05-06",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-03",
+          "end": "2019-06-03",
+          "sessions": 1
+        }
+      ],
+      "summary": "2 gap(s), 2 missing session(s), longest 1 session(s) from 2019-05-06 to 2019-05-06"
+    },
+    "BESI.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "BIM.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "CPR.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "DIE.BR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "DNB.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "DSFIR.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2023-04-18",
+      "last_date": "2026-12-18",
+      "rows": 940,
+      "expected_sessions": 940,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "EDEN.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "EDP.LS": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "EDPR.LS": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "ENEL.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "ENI.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "EQNR.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "RACE.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2016-01-04",
+      "last_date": "2026-12-18",
+      "rows": 2788,
+      "expected_sessions": 2788,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "FBK.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "GALP.LS": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "GBLB.BR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "G.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "HAVAS.AS": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2024-12-16",
+      "last_date": "2026-12-18",
+      "rows": 513,
+      "expected_sessions": 513,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "HEIA.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "INGA.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ISP.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "INW.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-06-22",
+      "last_date": "2026-12-18",
+      "rows": 2925,
+      "expected_sessions": 2924,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "IPN.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "JMT.LS": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "KBC.BR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "KRZ.IR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3044,
+      "missing_sessions": 2,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2019-05-06",
+          "end": "2019-05-06",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-03",
+          "end": "2019-06-03",
+          "sessions": 1
+        }
+      ],
+      "summary": "2 gap(s), 2 missing session(s), longest 1 session(s) from 2019-05-06 to 2019-05-06"
+    },
+    "KRX.IR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3044,
+      "missing_sessions": 2,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2019-05-06",
+          "end": "2019-05-06",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-03",
+          "end": "2019-06-03",
+          "sessions": 1
+        }
+      ],
+      "summary": "2 gap(s), 2 missing session(s), longest 1 session(s) from 2019-05-06 to 2019-05-06"
+    },
+    "PHIA.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "KOG.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "KPN.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "LDO.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "MB.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "MONC.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "MOWI.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "NN.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "NHY.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "PST.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-10-27",
+      "last_date": "2026-12-18",
+      "rows": 2834,
+      "expected_sessions": 2833,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "PRX.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2019-09-11",
+      "last_date": "2026-12-18",
+      "rows": 1864,
+      "expected_sessions": 1864,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "PRY.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "REC.MI": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2026-07-17",
+      "last_date": "2026-11-24",
+      "rows": 93,
+      "expected_sessions": 93,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "RYA.IR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3044,
+      "missing_sessions": 2,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2019-05-06",
+          "end": "2019-05-06",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-03",
+          "end": "2019-06-03",
+          "sessions": 1
+        }
+      ],
+      "summary": "2 gap(s), 2 missing session(s), longest 1 session(s) from 2019-05-06 to 2019-05-06"
+    },
+    "DIM.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "SRG.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "SW.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "STLAM.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "TEL.OL": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "expected_sessions": 3006,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "TEN.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "TRN.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "UCB.BR": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "UCG.MI": {
+      "indexes": [
+        "Euronext 100",
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "VIV.PA": {
+      "indexes": [
+        "Euronext 100"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "WKL.AS": {
+      "indexes": [
+        "Euronext 100",
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "ABN.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-11-20",
+      "last_date": "2026-12-18",
+      "rows": 2836,
+      "expected_sessions": 2837,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "EXO.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2022-08-12",
+      "last_date": "2026-12-18",
+      "rows": 1114,
+      "expected_sessions": 1114,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "IMCD.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "RAND.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "REN.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "SHELL.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "expected_sessions": 3064,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2015-12-31",
+          "end": "2015-12-31",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2015-12-31 to 2015-12-31"
+    },
+    "UMG.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2021-09-21",
+      "last_date": "2026-12-18",
+      "rows": 1345,
+      "expected_sessions": 1345,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "UNA.AS": {
+      "indexes": [
+        "AEX"
+      ],
+      "status": "ok",
+      "first_date": "2020-12-04",
+      "last_date": "2026-12-18",
+      "rows": 1548,
+      "expected_sessions": 1548,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "ACS.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ACX.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "AMS.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ANA.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ANE.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2021-07-02",
+      "last_date": "2026-12-18",
+      "rows": 1400,
+      "expected_sessions": 1400,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BBVA.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "BKT.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "CABK.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "CLNX.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-05-07",
+      "last_date": "2026-12-18",
+      "rows": 2976,
+      "expected_sessions": 2976,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "COL.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "AENA.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-02-11",
+      "last_date": "2026-12-18",
+      "rows": 3034,
+      "expected_sessions": 3034,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ELE.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ENG.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "FDR.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "FER.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "GRF.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "IAG.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "IBE.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "IDR.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ITX.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "LOG.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "MAP.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "MRL.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "MTS.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "NTGY.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "PUIG.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2024-05-03",
+      "last_date": "2026-12-18",
+      "rows": 674,
+      "expected_sessions": 674,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "RED.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "REP.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "ROVI.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "SAB.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "SAN.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "SCYR.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "SLR.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "TEF.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "expected_sessions": 3062,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "UNI.MC": {
+      "indexes": [
+        "IBEX 35"
+      ],
+      "status": "ok",
+      "first_date": "2017-06-30",
+      "last_date": "2026-12-18",
+      "rows": 2423,
+      "expected_sessions": 2423,
+      "missing_sessions": 1,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2018-09-20",
+          "end": "2018-09-20",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2018-09-20 to 2018-09-20"
+    },
+    "A2A.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "AMP.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "AVIO.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-07-31",
+      "last_date": "2026-12-18",
+      "rows": 2896,
+      "expected_sessions": 2895,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "AZM.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BGN.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BMED.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BMPS.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BAMI.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BPE.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BC.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "BZU.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "FCT.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "HER.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "IG.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2016-11-07",
+      "last_date": "2026-12-18",
+      "rows": 2571,
+      "expected_sessions": 2571,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "LTMC.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2023-05-03",
+      "last_date": "2026-12-18",
+      "rows": 923,
+      "expected_sessions": 923,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "NEXI.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2019-04-18",
+      "last_date": "2026-12-18",
+      "rows": 1950,
+      "expected_sessions": 1950,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "PIRC.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2017-10-04",
+      "last_date": "2026-12-18",
+      "rows": 2339,
+      "expected_sessions": 2339,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "SPM.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "STMMI.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "TPRO.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2022-02-15",
+      "last_date": "2026-12-18",
+      "rows": 1232,
+      "expected_sessions": 1232,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "TIT.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "UNI.MI": {
+      "indexes": [
+        "FTSE MIB"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "expected_sessions": 3042,
+      "missing_sessions": 0,
+      "unexpected_dates": 1,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "ABB.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "ADDT-B.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "ALFA.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "ASSA-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "AZN.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "ATCO-A.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "BOL.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "EPI-A.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2018-06-18",
+      "last_date": "2026-12-18",
+      "rows": 2138,
+      "expected_sessions": 2140,
+      "missing_sessions": 3,
+      "unexpected_dates": 1,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "EQT.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2019-09-24",
+      "last_date": "2026-12-18",
+      "rows": 1821,
+      "expected_sessions": 1821,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "ERIC-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "ESSITY-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2017-06-15",
+      "last_date": "2026-12-18",
+      "rows": 2393,
+      "expected_sessions": 2393,
+      "missing_sessions": 3,
+      "unexpected_dates": 3,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "EVO.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-03-20",
+      "last_date": "2026-12-18",
+      "rows": 2956,
+      "expected_sessions": 2955,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SHB-A.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "HM-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "HEXA-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "INDU-C.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "INVE-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "LIFCO-B.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "NIBE-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "NDA-SE.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SAAB-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SAND.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SCA-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SEB-A.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SKA-B.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SKF-B.ST": {
+      "indexes": [
+        "OMXS 30"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "SWED-A.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "TEL2-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "TELIA.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "VOLV-B.ST": {
+      "indexes": [
+        "OMXS 30",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "MAERSK-A.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "MAERSK-B.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "ALSYDB.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "AMBU-B.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "CARL-B.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "COLO-B.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "DANSKE.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "DEMANT.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "DSV.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "FLS.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "GMAB.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "GN.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "ISS.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "JYSK.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "NKT.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "NDA-DK.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "NOVO-B.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "NSIS-B.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "PNDORA.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "ROCK-B.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "RBREW.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "TRYG.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "VWS.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "ZEAL.CO": {
+      "indexes": [
+        "OMXC 25"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "expected_sessions": 2994,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "ORSTED.CO": {
+      "indexes": [
+        "OMXC 25",
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2016-06-09",
+      "last_date": "2026-12-18",
+      "rows": 2638,
+      "expected_sessions": 2639,
+      "missing_sessions": 1,
+      "unexpected_dates": 0,
+      "gaps": [
+        {
+          "start": "2026-03-23",
+          "end": "2026-03-23",
+          "sessions": 1
+        }
+      ],
+      "summary": "1 gap(s), 1 missing session(s), longest 1 session(s) from 2026-03-23 to 2026-03-23"
+    },
+    "ATCO-B.ST": {
+      "indexes": [
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "expected_sessions": 3009,
+      "missing_sessions": 3,
+      "unexpected_dates": 4,
+      "gaps": [
+        {
+          "start": "2019-06-10",
+          "end": "2019-06-10",
+          "sessions": 1
+        },
+        {
+          "start": "2019-06-17",
+          "end": "2019-06-17",
+          "sessions": 1
+        },
+        {
+          "start": "2019-08-05",
+          "end": "2019-08-05",
+          "sessions": 1
+        }
+      ],
+      "summary": "3 gap(s), 3 missing session(s), longest 1 session(s) from 2019-06-10 to 2019-06-10"
+    },
+    "KNEBV.HE": {
+      "indexes": [
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "expected_sessions": 3009,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "NOKIA.HE": {
+      "indexes": [
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "expected_sessions": 3009,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "NDA-FI.HE": {
+      "indexes": [
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "expected_sessions": 3009,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "SAMPO.HE": {
+      "indexes": [
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "expected_sessions": 3009,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    },
+    "UPM.HE": {
+      "indexes": [
+        "OMXN 40"
+      ],
+      "status": "ok",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "expected_sessions": 3009,
+      "missing_sessions": 0,
+      "unexpected_dates": 0,
+      "gaps": [],
+      "summary": "0 gap(s), 0 missing session(s)"
+    }
+  }
+}
