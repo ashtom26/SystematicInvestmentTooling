@@ -16,10 +16,12 @@ $$
 
 $$
 r_{i,t} = \sigma_{i,t} z_{i,t}, \qquad
-\sigma_{i,t}^2 = \omega_i + \left(\alpha_i + \gamma_i \mathbb{1}\{r_{i,t-1} < 0\}\right) r_{i,t-1}^2 + \beta_i \sigma_{i,t-1}^2,
+\sigma_{i,t}^2 = \omega_i + \left(\alpha_i + \gamma_i\,\mathbf{1}_{[r_{i,t-1} < 0]}\right) r_{i,t-1}^2 + \beta_i \sigma_{i,t-1}^2,
 $$
 
 with $z_{i,t} \sim t_{\nu_i}$ (standardized). The zero mean avoids extrapolating the training drift.
+
+$\mathbf{1}_{[A]}$ is the indicator: 1 if $A$ is true, else 0. Yesterday's squared return gets weight $\alpha_i$ after an up day and $\alpha_i + \gamma_i$ after a down day. With $\gamma_i > 0$, falls raise volatility more than rises of the same size (leverage effect). GJR stands for Glosten, Jagannathan and Runkle (1993).
 
 **Standardized residuals.** $\hat z_{i,t} = r_{i,t} / \hat\sigma_{i,t}$. These are i.i.d.-like draws that the model filters out of the returns. By default each stock's residuals are demeaned, $\hat z_{i,t} \leftarrow \hat z_{i,t} - \bar{\hat z}_i$. Without this, resampling would carry the training-window average return into every path (`demean=False` keeps that drift).
 
@@ -30,7 +32,7 @@ with $z_{i,t} \sim t_{\nu_i}$ (standardized). The zero mean avoids extrapolating
 3. Set $r^{(n)}_{i,h} = \sigma^{(n)}_{i,h}\,\hat z_{i,\tau_{n,h}}$ and update the variance:
 
 $$
-\left(\sigma^{(n)}_{i,h+1}\right)^2 = \omega_i + \left(\alpha_i + \gamma_i \mathbb{1}\{r^{(n)}_{i,h} < 0\}\right) \left(r^{(n)}_{i,h}\right)^2 + \beta_i \left(\sigma^{(n)}_{i,h}\right)^2 .
+\left(\sigma^{(n)}_{i,h+1}\right)^2 = \omega_i + \left(\alpha_i + \gamma_i\,\mathbf{1}_{[r^{(n)}_{i,h} < 0]}\right) \left(r^{(n)}_{i,h}\right)^2 + \beta_i \left(\sigma^{(n)}_{i,h}\right)^2 .
 $$
 
 The first step starts from the one-step-ahead variance at the end of the training window.
@@ -50,10 +52,10 @@ The first step starts from the one-step-ahead variance at the end of the trainin
 For each stock and day, the probability integral transform (PIT) is the share of simulated paths below the realized return:
 
 $$
-u_{i,h} = \frac{1}{N}\sum_{n=1}^{N} \mathbb{1}\{ r^{(n)}_{i,h} < r^{\text{real}}_{i,h} \}.
+u_{i,h} = \frac{1}{M}\sum_{n=1}^{M} \mathbf{1}_{[r^{(n)}_{i,h} < r^{\text{real}}_{i,h}]},
 $$
 
-A well-calibrated model has $\bar u \approx 0.5$, coverage of the 90% band $\approx 0.90$ and coverage of the 50% band $\approx 0.50$.
+where $M$ is the number of paths. A well-calibrated model has $\bar u \approx 0.5$, coverage of the 90% band $\approx 0.90$ and coverage of the 50% band $\approx 0.50$.
 
 Results for 197 stocks, 2,055 training days, 1,018 holdout days, 500 paths and block length 5:
 
@@ -88,9 +90,11 @@ An earlier version, which differed only in not demeaning the residuals, was stab
 ## Limitations
 
 - **Constant parameters.** GARCH parameters are fixed over the training window. Regime changes are not modelled.
-- **Survivorship bias.** The universe is today's index members, so failed or delisted companies are missing.
+- **Cross-stock dependence is overstated.** Whole days are resampled, so 2020 crisis days, with very high correlation, appear in every path at their historical frequency. Equal-weight volatility is 44% too high on the holdout, against 15% per stock. Portfolio risk and diversification are therefore pessimistic. Possible fixes: DCC-GARCH for time-varying correlation, a training window without 2020, or rescaling paths to a target volatility.
+- **Survivorship bias.** The universe is today's index members, so failed or delisted companies are missing. Simulated returns inherit this upward bias.
 - **Excluded stocks.** Stocks with incomplete data or breaks are dropped (`model.excluded`, `model.flagged`). This narrows the universe.
-- **Holiday zeros.** Zero returns on carried-forward days slightly distort the joint residuals. This effect is not measured.
+- **Holiday zeros.** When one exchange is closed, its stocks carry the last price, a zero return. That is about 2.5% of training returns and 2.0% of holdout returns. These zeros lower the fitted volatility slightly and break the joint day structure: a resampled day pairs a zero for one market with real moves for others. Not corrected.
+- **Single fit, not walk-forward.** `build_fhs` fits once on the whole training window. For a backtest that rebalances over time, refit on data up to each rebalance date only (an expanding or rolling window). Using one model fitted on later data is look-ahead.
 - **Calibration only.** The validation checks marginal calibration of each stock. It does not test portfolio-level results, which need their own backtest.
 
 ## Usage
