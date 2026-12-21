@@ -88,16 +88,38 @@ def raw_price_path(ticker: str) -> Path:
     return RAW_PRICE_DIR / f"{ticker}.parquet"
 
 
+DATE_STR_SUFFIX = "_str"  # readable copies of date columns, for parquet viewers only
+
+
+def write_parquet(frame: pd.DataFrame, path: Path) -> None:
+    """Write a date-indexed frame, adding ISO text copies of its dates (date_str, fx_date_str).
+
+    Parquet stores dates as timestamps, which some viewers show as epoch numbers. The text
+    columns are for reading only; read_parquet() drops them so code always uses timestamps.
+    """
+    out = frame.copy()
+    out["date" + DATE_STR_SUFFIX] = out.index.strftime("%Y-%m-%d")
+    for col in [c for c in frame.columns if pd.api.types.is_datetime64_any_dtype(frame[c])]:
+        out[col + DATE_STR_SUFFIX] = out[col].dt.strftime("%Y-%m-%d")
+    out.to_parquet(path)
+
+
+def read_parquet(path: Path) -> pd.DataFrame:
+    """Read a frame written by write_parquet(), without the text date columns."""
+    frame = pd.read_parquet(path)
+    return frame.drop(columns=[c for c in frame.columns if c.endswith(DATE_STR_SUFFIX)])
+
+
 def load_raw_prices(ticker: str) -> pd.DataFrame | None:
     """Return the stored raw prices for a ticker, or None if no file exists yet."""
     path = raw_price_path(ticker)
-    return pd.read_parquet(path) if path.exists() else None
+    return read_parquet(path) if path.exists() else None
 
 
 def save_raw_prices(ticker: str, prices: pd.DataFrame) -> Path:
     RAW_PRICE_DIR.mkdir(parents=True, exist_ok=True)
     path = raw_price_path(ticker)
-    prices.to_parquet(path)
+    write_parquet(prices, path)
     return path
 
 

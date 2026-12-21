@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 import yfinance as yf
 
-from data_pipeline.prices import DATA_DIR, _load_json, _write_json, end_exclusive
+from data_pipeline.prices import DATA_DIR, _load_json, _write_json, end_exclusive, read_parquet, write_parquet
 
 FX_DIR = DATA_DIR / "fx"
 FX_METADATA_PATH = DATA_DIR / "fx_metadata.json"
@@ -46,7 +46,7 @@ def fx_path(currency: str) -> Path:
 def load_fx(currency: str) -> pd.DataFrame | None:
     """Return the cached rates for a currency, or None if not cached yet."""
     path = fx_path(currency)
-    return pd.read_parquet(path) if path.exists() else None
+    return read_parquet(path) if path.exists() else None
 
 
 def download_fx(currency: str, start: str, end: str) -> pd.DataFrame:
@@ -77,7 +77,7 @@ def update_fx(currency: str, end: date | None = None, full_refresh: bool = False
             combined = pd.concat([existing[existing.index < new.index.min()], new]).sort_index()
 
     FX_DIR.mkdir(parents=True, exist_ok=True)
-    combined.to_parquet(fx_path(currency))
+    write_parquet(combined, fx_path(currency))
     return combined
 
 
