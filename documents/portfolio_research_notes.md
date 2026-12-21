@@ -1,6 +1,6 @@
 # Portfolio research notes
 
-_Last updated: 2026-12-20_
+_Last updated: 2026-12-21_
 
 Plan: (1) visualize prices, (2) feature engineering, (3) portfolio optimization: standard, RL, JEPA.
 
@@ -26,6 +26,8 @@ Plan: (1) visualize prices, (2) feature engineering, (3) portfolio optimization:
 - **Adjusted prices.** Use `Adj Close` (EUR total return) for returns only; size share counts on `Close Unadjusted` (actual traded price).
 - **Fixed fees dominate at this size.** Example: a 2 € fee on a 150 € order is 1.3%. Weekly rebalancing needs a turnover penalty or no-trade bands.
 - **Survivorship bias.** The universe is today's index constituents, so a backtest from 2015 is biased upward. Mitigate by excluding a stock from dates before it joined the index, or keep this caveat attached to every result.
+- **Universe drift.** The pipeline's `universe` step re-scrapes Wikipedia and rewrites `mapping/stock_universe.py` on every default run. Members that leave an index keep their parquet files and metadata entries, because steps merge and never delete. Results can change between runs without notice. Use `--steps raw fx eur` for a stable universe, and review the `stock_universe.py` diff before committing it. Historical membership dates are not recorded.
+- **Split records.** `Close Unadjusted` undoes Yahoo's split-adjusted `Close` using Yahoo's `Stock Splits` records. 56 tickers have splits; 45 records are non-standard (bonus shares such as 1.1 for AI.PA, consolidations below 1, merger ratios such as 0.004 for A5G.IR). A missing or wrong record shifts all earlier `Close Unadjusted` values by that ratio. Corporate events Yahoo doesn't record show up as single-day breaks; STLAP.PA, BMPS.MI and SPM.MI are flagged and excluded by FHS for this reason. Spot-check a ticker's split records against its investor-relations page before sizing trades from old prices.
 - **Calendar gaps.** Gaps in `data/raw_prices_metadata.json` are mostly single days shared by a whole exchange, which points to a calendar vs Yahoo mismatch rather than lost data.
 
 ---
@@ -36,7 +38,7 @@ Plotting every series one by one doesn't scale to 230 tickers. Use summary views
 
 | View | Purpose |
 |---|---|
-| Data-quality heatmap (ticker × month, missing sessions) | Read from `metadata.json` |
+| Data-quality heatmap (ticker × month, missing sessions) | Read from `raw_prices_metadata.json` |
 | Cross-section table: 1W/1M/3M/6M/1Y return, vol, max DD, score; sortable | Main screening view |
 | Risk/return scatter, coloured by index/sector | Spot outliers; click to see the price chart |
 | Clustered correlation heatmap (hierarchical) | Find redundant names; feeds diversification |
@@ -213,6 +215,80 @@ Each family is detailed, with references, in **Appendix A**.
 6. Add a synthetic data generator, starting with the block bootstrap (§3.4).
 7. Run the ML, RL and JEPA experiments on the same backtester (§3.2, §3.3, §3.5).
 
+---
+
+## 5. Foundation models: application, data and library plan
+
+Paper summaries (Chronos, Chronos-2): `C:\Users\thoma\research\foundation_models\foundation_model_summary.html`.
+
+### 5.1 Where they fit
+
+Foundation models don't choose weights. They supply forecasts to the optimizer and backtester (§3.1); the 50 names, the 1–5% bounds, integer shares and costs stay there.
+
+| Role | Input | Output | Used by | Expected value |
+|---|---|---|---|---|
+| A. Risk forecaster | Daily ln(H/L) or weekly realized vol | Next-week vol, with quantiles | Inverse vol, risk parity, CVaR, vol targeting | **Highest**: vol clusters |
+| B. Return quantiles | Weekly log returns | Quantiles 1%–99% (Chronos-2 outputs these directly) | CVaR, risk budgets | Medium: tails usable, median weak |
+| C. Ranking feature | Weekly log returns | Median forecast, quantile spread | LightGBM ranker (A.2), checked by rank IC | Low: Chronos loses to Naive on FX (MASE 2.0–2.4 vs 1.9) |
+| D. Related series (Chronos-2) | Stock + index, FX, sector average in one group | Forecast conditioned on them | As A or B | Unproven: gains in the paper come from strong drivers; stocks have no known-future inputs |
+
+- **Horizon:** feed a weekly series (about 600 points since 2015) and forecast one step. Don't sum daily quantiles: quantiles don't add.
+- **Evaluation:** only the cross-sectional ordering matters, so use rank IC and the backtest, never MASE.
+- **Leakage:** Chronos-2's real training data lists no financial series. For strict tests, also evaluate after its release (October 2025).
+- **Fine-tuning:** on each walk-forward training window only. The 28M Chronos-2 is small enough.
+- **Compute:** 230 stocks × 600 dates ≈ 140k forecasts per backtest, minutes on a GPU (paper: about 300 series/s). Cache them.
+- **Scenarios:** keep FHS. Chronos-2 outputs quantiles, not joint paths across stocks.
+
+### 5.2 Data preparation (from `data/`)
+
+1. **Weekly panels** (date × ticker), one parquet per series:
+   - log return from `Adj Close`, on each stock's last trading day of the week;
+   - realized vol from Σ(ln H/L)² (Parkinson), which is unaffected by FX conversion;
+   - log volume;
+   - `Close Unadjusted`, for order sizing.
+2. **Own calendar per stock.** Don't carry prices over other exchanges' holidays (the zero returns are noise to the model). Mark gaps as missing: Chronos-2 takes a mask, Chronos a PAD token.
+3. **Cut-off.** The input for rebalance week t ends at that Friday's close; trades are at the next open or close. Fix the convention once and enforce it in code.
+4. **Eligibility per date:** at least 52 weeks of history, no flagged break, enough recent data. Survivorship bias remains a caveat (§0).
+5. **Related series (Chronos-2):** equal-weight universe return, own-index average and FX returns are buildable now. Sectors need a static mapping (e.g. GICS) in `mapping/`. Known-future inputs: only calendar effects (trading days per week).
+6. **Forecast store:** `data/forecasts/<model>/<config-hash>.parquet`, with columns date, ticker, horizon and one per quantile.
+
+Fix first: the 45 non-standard split records, and the decision on STLAP.PA, BMPS.MI and SPM.MI (§0).
+
+### 5.3 Library plan
+
+```
+data_pipeline/        (exists) download, EUR conversion, metadata
+panel/                weekly/daily panels; point-in-time access
+features/             §2 features
+forecasting/          base.py: Forecaster.fit(panel, until), predict(panel, asof, horizon)
+                      naive, har, garch, momentum, chronos2 (zero-shot, fine-tune, embeddings), lgbm_ranker
+portfolio/            selection, 1–5% bounds, integer shares, costs, optimizers
+backtest/             weekly walk-forward engine
+evaluation/           rank IC, coverage, performance metrics, reports
+scenario_generation/  (exists) FHS and other generators
+experiments/          # %% runners and configs
+```
+
+**Rules:**
+- **No look-ahead by construction:** a panel sliced at a date returns no later rows. A test changes all data after that date and checks the forecast is identical.
+- **Reproducible:** each run's config is a frozen dataclass, hashed to key cached results.
+- **Tested:** pytest for the constraints (Σw = 1, every w in [1%, 5%], exactly 50 names), the cost accounting and the cut-off rule.
+
+| Phase | Build | Done when |
+|---|---|---|
+| 1 | `panel/`, forecast store | Panels rebuild with one command; look-ahead test passes |
+| 2 | `portfolio/`, `backtest/` with 1/N and inverse vol | Net-of-cost equity curve with integer shares (§4, steps 4–5) |
+| 3 | `evaluation/` | Standard report: rank IC, turnover, Sharpe, drawdown, coverage |
+| 4 | Momentum, HAR, GJR-GARCH | Classical baselines set the bar |
+| 5 | `chronos2.py`, zero-shot, roles A and B | Vol compared with HAR; quantiles compared with FHS coverage |
+| 6 | LightGBM ranker plus Chronos-2 features | IC gained by the new features, walk-forward |
+| 7 | Fine-tuning per window; role D | Gain over phase 5 on the same backtest |
+| 8 | Decision-focused learning, RL, JEPA (§3.2–3.3) | Only if phases 4–7 show an edge |
+
+**Dependencies, added when their phase starts:** `cvxpy` with `highs` (phase 2), `chronos-forecasting` (phase 5), `lightgbm` (phase 6), `pytest`.
+
+**Stop rule:** if phase 5 adds nothing beyond HAR and GARCH on volatility, stop the foundation-model track. That matches the published finance evaluations (A.5).
+
 ## Appendix A. Modeling alternatives in detail (§3.5)
 
 Conventions for this project, used throughout:
@@ -283,6 +359,24 @@ Sequence models take raw multivariate windows per stock as input (returns, ln H/
 - **Better target:** volatility is persistent and therefore more forecastable, so it may be the better first target for sequence models.
 - **Libraries:** `neuralforecast` (Nixtla: NHITS, PatchTST, TFT, iTransformer and more), THUML Time-Series-Library, `pytorch-forecasting`, `darts`, GluonTS (DeepAR), Qlib (finance models such as ALSTM, Transformer, TRA and HIST).
 
+#### Selective state space models (Mamba)
+
+Paper summary: `C:\Users\thoma\research\state_space_models\mamba_summary.html`.
+
+- **What it is:** an architecture, not a pretrained forecaster. Its released weights are language models, so there is no zero-shot use: it must be trained here.
+- **Link to FHS:** GJR-GARCH is a one-state selective SSM. The recurrence is linear in σ², and the input weight α + γ·1[r<0] depends on the input. Mamba learns such gates with 16 states per channel.
+- **Best use:** volatility forecaster (role A, §5.1). Daily windows per stock (ln H/L, returns, volume, market return); target is next-week realized vol; one small model pooled across stocks.
+  - Test against GJR-GARCH, HAR and a GRU of the same size.
+- **Other uses:**
+  - ranking feature (rank IC), where a small edge at best is expected;
+  - backbone for JEPA or RL (§3.2–3.3), or for intraday data, where sequences are long.
+- **Weak fit:**
+  - Its strength is long contexts (8K–1M steps). Here windows are 60–250 days, and about 0.7M daily rows support only ~10⁴–10⁵ parameters.
+  - In the paper, selection hurts on regularly sampled signals (raw audio).
+  - It reads an ordered sequence, so it can't model across stocks. Use market or sector inputs, or a separate attention or ranking layer.
+- **Compute:** `mamba-ssm` needs an NVIDIA CUDA GPU, which isn't available here. Use pure PyTorch (`mambapy`, or about 100 lines of own code); the CPU is fine at this size.
+- **When:** after phases 4–5 (§5.3), as `forecasting/mamba.py`. Same stop rule: drop it if it doesn't beat HAR and GJR-GARCH on volatility.
+
 ### A.5 Time-series foundation models (TSFMs)
 
 **Idea.**
@@ -292,23 +386,23 @@ Sequence models take raw multivariate windows per stock as input (returns, ln H/
 
 **Main models:**
 
-| Model | Architecture / notes | Reference |
-|---|---|---|
-| Chronos | Values are scaled and quantized into tokens, then fed to a T5 language model. Univariate, probabilistic. | Ansari et al. (2024), *TMLR*, arXiv 2403.07815 |
+| Model | Architecture / notes | Reference                                                                                                                          |
+|---|---|------------------------------------------------------------------------------------------------------------------------------------|
+| Chronos | Values are scaled and quantized into tokens, then fed to a T5 language model. Univariate, probabilistic. | Ansari et al. (2024), *TMLR*, [arXiv 2403.07815](https://arxiv.org/pdf/2403.07815)                                                                                 |
 | Chronos-Bolt | Patch-based, direct multi-step output. Up to 250× faster than Chronos. Univariate. | [AWS blog](https://aws.amazon.com/blogs/machine-learning/fast-and-accurate-zero-shot-forecasting-with-chronos-bolt-and-autogluon/) |
-| Chronos-2 | 120M parameters, encoder-only. Multivariate and covariate-aware via group attention (in-context learning across series). Apache-2.0. | [arXiv 2510.15821](https://arxiv.org/abs/2510.15821) |
-| TimesFM | Decoder-only, patched input. | Das et al. (2024), ICML, arXiv 2310.10688 |
-| TimesFM 2.5 | 200M parameters, 16k context, optional quantile head (Sep 2025). | [GitHub](https://github.com/google-research/timesfm) |
-| Moirai | Masked encoder, "any-variate" attention, mixture-distribution output. | Woo et al. (2024), ICML, arXiv 2402.02592 |
-| Moirai 2.0 | Decoder-only, quantile loss. Smaller and faster than Moirai 1. | [arXiv 2511.11698](https://arxiv.org/abs/2511.11698) |
-| Lag-Llama | Decoder-only, uses lag features. Probabilistic. | Rasul et al. (2023), arXiv 2310.08278 |
-| MOMENT | Masked-reconstruction encoder for forecasting, classification and embeddings. | Goswami et al. (2024), ICML, arXiv 2402.03885 |
-| Tiny Time Mixers (TTM) | Under 1M parameters (MLP-Mixer). Runs on CPU; easy to fine-tune. | Ekambaram et al. (2024), NeurIPS (IBM) |
-| Timer / Sundial | Generative pretrained Transformers (THUML). | Liu et al. (2024, ICML); Liu et al. (2025) |
-| Toto | Decoder-only, observability data (Datadog). Topped GIFT-Eval at release. | [arXiv 2505.14766](https://arxiv.org/abs/2505.14766) |
-| TiRex | xLSTM-based. Reported state of the art on GIFT-Eval. | [arXiv 2505.23719](https://export.arxiv.org/pdf/2505.23719) |
-| TimeGPT | Closed API (Nixtla). | Garza, Mergenthaler-Canseco (2023), arXiv 2310.03589 |
-| FinCast | Finance-specific foundation model. | [arXiv 2508.19609](https://arxiv.org/pdf/2508.19609) |
+| Chronos-2 | 120M parameters, encoder-only. Multivariate and covariate-aware via group attention (in-context learning across series). Apache-2.0. | [arXiv 2510.15821](https://arxiv.org/abs/2510.15821)                                                                               |
+| TimesFM | Decoder-only, patched input. | Das et al. (2024), ICML, arXiv 2310.10688                                                                                          |
+| TimesFM 2.5 | 200M parameters, 16k context, optional quantile head (Sep 2025). | [GitHub](https://github.com/google-research/timesfm)                                                                               |
+| Moirai | Masked encoder, "any-variate" attention, mixture-distribution output. | Woo et al. (2024), ICML, arXiv 2402.02592                                                                                          |
+| Moirai 2.0 | Decoder-only, quantile loss. Smaller and faster than Moirai 1. | [arXiv 2511.11698](https://arxiv.org/abs/2511.11698)                                                                               |
+| Lag-Llama | Decoder-only, uses lag features. Probabilistic. | Rasul et al. (2023), arXiv 2310.08278                                                                                              |
+| MOMENT | Masked-reconstruction encoder for forecasting, classification and embeddings. | Goswami et al. (2024), ICML, arXiv 2402.03885                                                                                      |
+| Tiny Time Mixers (TTM) | Under 1M parameters (MLP-Mixer). Runs on CPU; easy to fine-tune. | Ekambaram et al. (2024), NeurIPS (IBM)                                                                                             |
+| Timer / Sundial | Generative pretrained Transformers (THUML). | Liu et al. (2024, ICML); Liu et al. (2025)                                                                                         |
+| Toto | Decoder-only, observability data (Datadog). Topped GIFT-Eval at release. | [arXiv 2505.14766](https://arxiv.org/abs/2505.14766)                                                                               |
+| TiRex | xLSTM-based. Reported state of the art on GIFT-Eval. | [arXiv 2505.23719](https://export.arxiv.org/pdf/2505.23719)                                                                        |
+| TimeGPT | Closed API (Nixtla). | Garza, Mergenthaler-Canseco (2023), arXiv 2310.03589                                                                               |
+| FinCast | Finance-specific foundation model. | [arXiv 2508.19609](https://arxiv.org/pdf/2508.19609)                                                                               |
 
 **Benchmark.** GIFT-Eval ([arXiv 2410.10393](https://pdf.arxiv.org/pdf/2410.10393)) covers 23 datasets and 144k series, ranked by MASE and CRPS. Its public leaderboard (Hugging Face, Salesforce/GIFT-Eval) changes often, so check it rather than trusting any paper's "#1" claim.
 
