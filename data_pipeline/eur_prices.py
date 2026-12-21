@@ -8,6 +8,7 @@ Output: data/eur_prices/<ticker>.parquet with columns
     Dividends                in EUR, on the ex-date
     Stock Splits, Volume     unchanged
     fx_rate, fx_date         the rate used and its date (always strictly before the row date)
+    date_str, fx_date_str    ISO text copies of the dates, for viewers (dropped by load_eur_prices)
 
 FX rule: a row dated t uses the last cached FX close dated strictly before t. A Yahoo FX
 bar for day t can close after the European stock close, so a same-day rate would carry
@@ -26,7 +27,7 @@ from pathlib import Path
 import pandas as pd
 
 from data_pipeline.fx import currency_for, load_fx
-from data_pipeline.prices import DATA_DIR, _load_json, _write_json, load_raw_prices
+from data_pipeline.prices import DATA_DIR, _load_json, _write_json, load_raw_prices, read_parquet, write_parquet
 
 EUR_PRICE_DIR = DATA_DIR / "eur_prices"
 EUR_METADATA_PATH = DATA_DIR / "eur_prices_metadata.json"
@@ -40,7 +41,7 @@ def eur_price_path(ticker: str) -> Path:
 def load_eur_prices(ticker: str) -> pd.DataFrame | None:
     """Return the stored EUR prices for a ticker, or None if not converted yet."""
     path = eur_price_path(ticker)
-    return pd.read_parquet(path) if path.exists() else None
+    return read_parquet(path) if path.exists() else None
 
 
 def unadjusted_close(raw: pd.DataFrame) -> pd.Series:
@@ -100,7 +101,7 @@ def run_eur_step(tickers: list[str]) -> dict[str, dict]:
                 entries[ticker] = {"status": "no_raw_data"}
                 continue
             eur = convert_to_eur(raw, ticker)
-            eur.to_parquet(eur_price_path(ticker))
+            write_parquet(eur, eur_price_path(ticker))
             lag_days = (eur.index - pd.DatetimeIndex(eur["fx_date"])).days
             entries[ticker] = {
                 "status": "ok",
