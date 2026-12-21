@@ -16,17 +16,17 @@ Plan: (1) visualize prices, (2) feature engineering, (3) portfolio optimization:
 | Rebalancing | weekly |
 | Costs | per-order fee + proportional (bps) + spread |
 | Universe | 230 tickers (`mapping/stock_universe.py`) |
-| History | 2015-01-01 → today (`data/prices/`) |
+| History | 2015-01-01 → today (`data/raw_prices/`, EUR in `data/eur_prices/`) |
 
 **Feasibility.** 50 × 1% = 50% ≤ 100% ≤ 50 × 5% = 250%, so the bounds are feasible.
 
 **Practical constraints found in the data:**
-- **Currencies are mixed.** `.ST` is in SEK, `.CO` in DKK and `.OL` in NOK; the rest are in EUR. FX rates are cached in `data/fx/` by `run_fx_loader`. `to_eur()` converts prices using the last rate strictly *before* each stock date, so there's no look-ahead.
+- **Currencies are mixed.** `.ST` is in SEK, `.CO` in DKK and `.OL` in NOK; the rest are in EUR. FX rates are cached in `data/fx/`. `data_pipeline.eur_prices` converts prices using the last rate strictly *before* each stock date, so there's no look-ahead.
 - **Integer shares.** About 6 names are above 750 €/share and can't be held under the 5% cap: MAERSK-A/B, ASML, RMS, ARGX and ADYEN. Many more are above 150 €, so they can't hit exactly 1%. The optimizer needs a lot-size-aware rounding step.
-- **Adjusted prices.** `auto_adjust=True` gives dividend-adjusted prices. That's correct for returns, but share counts should be sized on the raw `Close` (store both).
+- **Adjusted prices.** Use `Adj Close` (EUR total return) for returns only; size share counts on `Close Unadjusted` (actual traded price).
 - **Fixed fees dominate at this size.** Example: a 2 € fee on a 150 € order is 1.3%. Weekly rebalancing needs a turnover penalty or no-trade bands.
 - **Survivorship bias.** The universe is today's index constituents, so a backtest from 2015 is biased upward. Mitigate by excluding a stock from dates before it joined the index, or keep this caveat attached to every result.
-- **Calendar gaps.** Gaps in `data/metadata.json` are mostly single days shared by a whole exchange, which points to a calendar vs Yahoo mismatch rather than lost data.
+- **Calendar gaps.** Gaps in `data/raw_prices_metadata.json` are mostly single days shared by a whole exchange, which points to a calendar vs Yahoo mismatch rather than lost data.
 
 ---
 
@@ -205,7 +205,7 @@ Each family is detailed, with references, in **Appendix A**.
 
 ## 4. Suggested roadmap
 
-1. ~~Add FX conversion to EUR~~ (done: `fx_data_loader.py`). Still to do: store the raw `Close` for share sizing.
+1. ~~Add FX conversion to EUR~~ (done: `data_pipeline`, with `Close Unadjusted` for share sizing).
 2. Build the data-quality and cross-section views (§1).
 3. Write a feature module and an IC analysis (§2).
 4. Write the backtester: weekly, costs, integer shares, bounds, cardinality. Add baselines: 1/N, inverse vol, top-50 by score.
