@@ -1,6 +1,6 @@
 """OMX Stockholm 30 constituents, from Wikipedia, as Yahoo Finance tickers."""
 
-from mapping.indexes._common import read_wikipedia_table, validate_tickers, write_excluded
+from mapping.indexes._constituent_scraping import read_wikipedia_table, validate_tickers, write_excluded
 
 URL = "https://en.wikipedia.org/wiki/OMX_Stockholm_30"
 NAME = "omxs_30"
