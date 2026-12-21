@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-20T19:35:21+00:00",
+  "generated_at": "2026-12-21T10:45:05+00:00",
   "requested_start": "2014-12-01",
   "fx_directory": "data/fx",
   "rate_definition": "units of currency per 1 EUR; EUR price = local price / rate",
-  "lookahead_rule": "to_eur() uses the last rate strictly before the stock date by default",
   "currencies": {
     "SEK": {
       "pair": "EURSEK=X",
       "status": "ok",
       "first_date": "2014-12-01",
-      "last_date": "2026-12-20",
-      "rows": 3139,
+      "last_date": "2026-12-18",
+      "rows": 3138,
       "missing_weekdays": [
         "2017-07-11",
         "2017-11-16",
@@ -25,8 +24,8 @@
       "pair": "EURDKK=X",
       "status": "ok",
       "first_date": "2014-12-01",
-      "last_date": "2026-12-20",
-      "rows": 3139,
+      "last_date": "2026-12-18",
+      "rows": 3138,
       "missing_weekdays": [
         "2017-07-11",
         "2017-11-16",
@@ -41,8 +40,8 @@
       "pair": "EURNOK=X",
       "status": "ok",
       "first_date": "2014-12-01",
-      "last_date": "2026-12-20",
-      "rows": 3139,
+      "last_date": "2026-12-18",
+      "rows": 3138,
       "missing_weekdays": [
         "2017-07-11",
         "2017-11-16",

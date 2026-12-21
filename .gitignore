@@ -11,6 +11,8 @@ __pycache__/
 # Compiled executables
 *.exe
 
-# Downloaded price and FX files (data/*metadata.json stays tracked)
-data/prices/
+# Downloaded and derived data files (data/*metadata.json stays tracked)
+data/raw_prices/
+data/eur_prices/
 data/fx/
+data/scenarios/

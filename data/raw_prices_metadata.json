@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-20T18:18:57+00:00",
+  "generated_at": "2026-12-21T10:45:04+00:00",
   "requested_start": "2015-01-01",
-  "price_directory": "data/prices",
+  "price_directory": "data/raw_prices",
+  "currency": "listing currency (see data/eur_prices for EUR)",
   "tickers_count": 230,
   "tickers": {
     "AC.PA": {
@@ -10,6 +11,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 9,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -31,6 +35,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "incremental",
+      "dividends": 12,
+      "splits": 5,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -52,6 +59,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -74,6 +84,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 15,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -95,6 +108,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -116,6 +132,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -137,6 +156,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -158,6 +180,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -179,6 +204,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -200,6 +228,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -221,6 +252,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -242,6 +276,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -263,6 +300,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -284,6 +324,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -305,6 +348,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 15,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -326,6 +372,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -347,6 +396,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -368,6 +420,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -388,6 +443,9 @@
         "CAC 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -409,6 +467,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -429,6 +490,9 @@
         "CAC 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -450,6 +514,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -470,6 +537,9 @@
         "CAC 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -491,6 +561,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -512,6 +585,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -533,6 +609,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -554,6 +633,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -575,6 +657,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 9,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -596,6 +681,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -617,6 +705,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -638,6 +729,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -659,6 +753,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -680,6 +777,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -700,6 +800,9 @@
         "CAC 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 7,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -721,6 +824,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 48,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -742,6 +848,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -763,6 +872,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 48,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -784,6 +896,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 3,
+      "splits": 0,
       "first_date": "2023-04-14",
       "last_date": "2026-12-18",
       "rows": 942,
@@ -799,6 +914,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -820,6 +938,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -840,6 +961,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -861,6 +985,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2018-06-13",
       "last_date": "2026-12-18",
       "rows": 2183,
@@ -876,6 +1003,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -896,6 +1026,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 9,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -921,6 +1054,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 41,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -936,6 +1072,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 27,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -957,6 +1096,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 21,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -977,6 +1119,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -998,6 +1143,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1019,6 +1167,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 29,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1040,6 +1191,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 18,
+      "splits": 0,
       "first_date": "2016-06-10",
       "last_date": "2026-12-18",
       "rows": 2696,
@@ -1054,6 +1208,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1080,6 +1237,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1100,6 +1260,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1121,6 +1284,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1135,6 +1301,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1155,6 +1324,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -1170,6 +1342,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 4,
+      "splits": 0,
       "first_date": "2023-04-18",
       "last_date": "2026-12-18",
       "rows": 940,
@@ -1184,6 +1359,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1204,6 +1382,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1218,6 +1399,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 2,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1233,6 +1417,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 22,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1248,6 +1435,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 34,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1262,6 +1452,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 48,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -1277,6 +1470,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2016-01-04",
       "last_date": "2026-12-18",
       "rows": 2788,
@@ -1292,6 +1488,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1306,6 +1505,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1320,6 +1522,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1341,6 +1546,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1355,6 +1563,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 2,
+      "splits": 1,
       "first_date": "2024-12-16",
       "last_date": "2026-12-18",
       "rows": 513,
@@ -1370,6 +1581,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 22,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1391,6 +1605,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 26,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1412,6 +1629,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 18,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1427,6 +1647,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-06-22",
       "last_date": "2026-12-18",
       "rows": 2925,
@@ -1441,6 +1664,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1461,6 +1687,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1475,6 +1704,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 21,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1495,6 +1727,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1520,6 +1755,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 22,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1546,6 +1784,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 9,
+      "splits": 3,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1566,6 +1807,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 15,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -1581,6 +1825,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 29,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1602,6 +1849,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 9,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1617,6 +1867,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1632,6 +1885,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1646,6 +1902,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 33,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -1661,6 +1920,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1681,6 +1943,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -1696,6 +1961,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 19,
+      "splits": 0,
       "first_date": "2015-10-27",
       "last_date": "2026-12-18",
       "rows": 2834,
@@ -1711,6 +1979,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 7,
+      "splits": 1,
       "first_date": "2019-09-11",
       "last_date": "2026-12-18",
       "rows": 1864,
@@ -1726,6 +1997,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1740,6 +2014,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2026-07-17",
       "last_date": "2026-11-24",
       "rows": 93,
@@ -1754,6 +2031,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 7,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1779,6 +2059,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1800,6 +2083,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 21,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1814,6 +2100,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1835,6 +2124,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1849,6 +2141,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 25,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3007,
@@ -1864,6 +2159,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1879,6 +2177,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1893,6 +2194,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1914,6 +2218,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -1928,6 +2235,9 @@
         "Euronext 100"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3064,
@@ -1949,6 +2259,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -1969,6 +2282,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 19,
+      "splits": 0,
       "first_date": "2015-11-20",
       "last_date": "2026-12-18",
       "rows": 2836,
@@ -1989,6 +2305,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 4,
+      "splits": 0,
       "first_date": "2022-08-12",
       "last_date": "2026-12-18",
       "rows": 1114,
@@ -2003,6 +2322,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -2023,6 +2345,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 16,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -2043,6 +2368,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -2063,6 +2391,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 48,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3063,
@@ -2083,6 +2414,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2021-09-21",
       "last_date": "2026-12-18",
       "rows": 1345,
@@ -2097,6 +2431,9 @@
         "AEX"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 1,
       "first_date": "2020-12-04",
       "last_date": "2026-12-18",
       "rows": 1548,
@@ -2111,6 +2448,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 26,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2131,6 +2471,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 18,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2151,6 +2494,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 18,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2171,6 +2517,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2191,6 +2540,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 5,
+      "splits": 0,
       "first_date": "2021-07-02",
       "last_date": "2026-12-18",
       "rows": 1400,
@@ -2205,6 +2557,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 27,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2225,6 +2580,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 41,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2245,6 +2603,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2265,6 +2626,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 21,
+      "splits": 0,
       "first_date": "2015-05-07",
       "last_date": "2026-12-18",
       "rows": 2976,
@@ -2285,6 +2649,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2305,6 +2672,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 8,
+      "splits": 1,
       "first_date": "2015-02-11",
       "last_date": "2026-12-18",
       "rows": 3034,
@@ -2325,6 +2695,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2345,6 +2718,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2365,6 +2741,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 16,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2385,6 +2764,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 26,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2405,6 +2787,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 15,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2425,6 +2810,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2445,6 +2833,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 28,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2465,6 +2856,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 5,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2485,6 +2879,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2505,6 +2902,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2525,6 +2925,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 25,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2545,6 +2948,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2565,6 +2971,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 15,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2585,6 +2994,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 35,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2605,6 +3017,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 2,
+      "splits": 0,
       "first_date": "2024-05-03",
       "last_date": "2026-12-18",
       "rows": 674,
@@ -2619,6 +3034,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2639,6 +3057,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2659,6 +3080,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2679,6 +3103,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 20,
+      "splits": 3,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2699,6 +3126,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 31,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2719,6 +3149,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 19,
+      "splits": 3,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2739,6 +3172,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2759,6 +3195,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3062,
@@ -2779,6 +3218,9 @@
         "IBEX 35"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2017-06-30",
       "last_date": "2026-12-18",
       "rows": 2423,
@@ -2799,6 +3241,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2813,6 +3258,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2827,6 +3275,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 7,
+      "splits": 0,
       "first_date": "2015-07-31",
       "last_date": "2026-12-18",
       "rows": 2896,
@@ -2841,6 +3292,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 2,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2855,6 +3309,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 16,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2869,6 +3326,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 23,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2883,6 +3343,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 3,
+      "splits": 3,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2897,6 +3360,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2911,6 +3377,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2925,6 +3394,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2939,6 +3411,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2953,6 +3428,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 2,
+      "splits": 2,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2967,6 +3445,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -2981,6 +3462,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2016-11-07",
       "last_date": "2026-12-18",
       "rows": 2571,
@@ -2995,6 +3479,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 3,
+      "splits": 0,
       "first_date": "2023-05-03",
       "last_date": "2026-12-18",
       "rows": 923,
@@ -3009,6 +3496,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 2,
+      "splits": 0,
       "first_date": "2019-04-18",
       "last_date": "2026-12-18",
       "rows": 1950,
@@ -3023,6 +3513,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 7,
+      "splits": 0,
       "first_date": "2017-10-04",
       "last_date": "2026-12-18",
       "rows": 2339,
@@ -3037,6 +3530,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 3,
+      "splits": 3,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -3051,6 +3547,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 48,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -3065,6 +3564,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2022-02-15",
       "last_date": "2026-12-18",
       "rows": 1232,
@@ -3079,6 +3581,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 2,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -3093,6 +3598,9 @@
         "FTSE MIB"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3043,
@@ -3108,6 +3616,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3138,6 +3649,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3169,6 +3683,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3200,6 +3717,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 19,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3231,6 +3751,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3262,6 +3785,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3293,6 +3819,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 16,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3323,6 +3852,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 17,
+      "splits": 0,
       "first_date": "2018-06-18",
       "last_date": "2026-12-18",
       "rows": 2138,
@@ -3354,6 +3886,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2019-09-24",
       "last_date": "2026-12-18",
       "rows": 1821,
@@ -3369,6 +3904,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 19,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3400,6 +3938,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 9,
+      "splits": 0,
       "first_date": "2017-06-15",
       "last_date": "2026-12-18",
       "rows": 2393,
@@ -3431,6 +3972,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 1,
       "first_date": "2015-03-20",
       "last_date": "2026-12-18",
       "rows": 2956,
@@ -3462,6 +4006,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3493,6 +4040,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 19,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3524,6 +4074,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3554,6 +4107,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3585,6 +4141,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 20,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3615,6 +4174,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3646,6 +4208,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 2,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3676,6 +4241,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3707,6 +4275,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3738,6 +4309,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3769,6 +4343,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3800,6 +4377,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3830,6 +4410,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3860,6 +4443,9 @@
         "OMXS 30"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3891,6 +4477,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3922,6 +4511,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 22,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3953,6 +4545,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 31,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -3984,6 +4579,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -4014,6 +4612,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4035,6 +4636,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4055,6 +4659,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4075,6 +4682,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4096,6 +4706,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4117,6 +4730,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4138,6 +4754,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 14,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4158,6 +4777,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4179,6 +4801,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4199,6 +4824,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 11,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4220,6 +4848,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4240,6 +4871,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 8,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4260,6 +4894,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4280,6 +4917,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 8,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4300,6 +4940,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 2,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4320,6 +4963,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4341,6 +4987,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "incremental",
+      "dividends": 23,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4362,6 +5011,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 16,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4383,6 +5035,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 18,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4403,6 +5058,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4423,6 +5081,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4443,6 +5104,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 41,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4464,6 +5128,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 10,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4484,6 +5151,9 @@
         "OMXC 25"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 0,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 2993,
@@ -4505,6 +5175,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 7,
+      "splits": 0,
       "first_date": "2016-06-09",
       "last_date": "2026-12-18",
       "rows": 2638,
@@ -4525,6 +5198,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 24,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3010,
@@ -4555,6 +5231,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3009,
@@ -4569,6 +5248,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 25,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3009,
@@ -4583,6 +5265,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 13,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3009,
@@ -4597,6 +5282,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 12,
+      "splits": 1,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3009,
@@ -4611,6 +5299,9 @@
         "OMXN 40"
       ],
       "status": "ok",
+      "update": "refresh",
+      "dividends": 16,
+      "splits": 0,
       "first_date": "2015-01-02",
       "last_date": "2026-12-18",
       "rows": 3009,

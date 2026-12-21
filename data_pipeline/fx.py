@@ -1,28 +1,24 @@
-"""Tools to cache daily FX rates from Yahoo Finance and convert prices to EUR.
+"""Cache daily FX rates from Yahoo Finance.
 
-FX rates are stored as data/fx/EUR<CCY>.parquet with one column, `rate`, which is
-units of <CCY> per 1 EUR (Yahoo pair EUR<CCY>=X). EUR price = local price / rate.
-
-Look-ahead: a Yahoo FX daily bar dated d may close after the stock exchange close on d.
-By default, to_eur() therefore uses the last FX rate strictly before the stock date.
-Pass same_day_fx=True for end-of-day valuation, accepting a few hours of look-ahead.
+Files: data/fx/EUR<CCY>.parquet with one column, `rate`, in units of <CCY> per 1 EUR
+(Yahoo pair EUR<CCY>=X). A local price converts to EUR as price / rate.
+Conversion itself, with its look-ahead rule, is in data_pipeline.eur_prices.
 """
 
 from __future__ import annotations
 
-import json
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
 import yfinance as yf
 
-from sandbox.data_loader.historical_data_loader import DATA_DIR
+from data_pipeline.prices import DATA_DIR, _load_json, _write_json, end_exclusive
 
 FX_DIR = DATA_DIR / "fx"
 FX_METADATA_PATH = DATA_DIR / "fx_metadata.json"
 FX_START_DATE = "2014-12-01"  # a month before the price history, so the first prices have a prior rate
-REFETCH_DAYS = 7
+REFETCH_DAYS = 7  # the latest bars may be partial or revised, so they are re-fetched
 
 # Yahoo ticker suffix -> listing currency (checked against Yahoo on 2026-12-20)
 CURRENCY_BY_SUFFIX = {
@@ -31,7 +27,6 @@ CURRENCY_BY_SUFFIX = {
     ".ST": "SEK", ".CO": "DKK", ".OL": "NOK",
 }
 FX_PAIRS = {"SEK": "EURSEK=X", "DKK": "EURDKK=X", "NOK": "EURNOK=X"}
-PRICE_FIELDS = ["Open", "High", "Low", "Close"]
 
 
 def currency_for(ticker: str) -> str:
@@ -63,57 +58,27 @@ def download_fx(currency: str, start: str, end: str) -> pd.DataFrame:
     fx = raw[["Close"]].rename(columns={"Close": "rate"})
     fx.index = pd.DatetimeIndex(fx.index).tz_localize(None).normalize()
     fx.index.name = "date"
-    return fx[~fx.index.duplicated(keep="last")]
+    return fx[~fx.index.duplicated(keep="last")].sort_index()
 
 
-def update_fx(currency: str, end: date | None = None) -> pd.DataFrame:
+def update_fx(currency: str, end: date | None = None, full_refresh: bool = False) -> pd.DataFrame:
     """Create or extend the cached rates for a currency, and return them."""
-    end_exclusive = ((end or date.today()) + timedelta(days=1)).isoformat()
-    existing = load_fx(currency)
+    stop = end_exclusive(end)  # completed bars only, as for prices
+    existing = None if full_refresh else load_fx(currency)
 
     if existing is None or existing.empty:
-        combined = download_fx(currency, FX_START_DATE, end_exclusive)
+        combined = download_fx(currency, FX_START_DATE, stop)
     else:
         start = (existing.index.max() - timedelta(days=REFETCH_DAYS)).date().isoformat()
-        new = download_fx(currency, start, end_exclusive)
-        combined = pd.concat([existing, new])
-        combined = combined[~combined.index.duplicated(keep="last")].sort_index()
+        new = download_fx(currency, start, stop)
+        if new.empty:
+            combined = existing
+        else:
+            combined = pd.concat([existing[existing.index < new.index.min()], new]).sort_index()
 
     FX_DIR.mkdir(parents=True, exist_ok=True)
     combined.to_parquet(fx_path(currency))
     return combined
-
-
-def to_eur(prices: pd.DataFrame, ticker: str, same_day_fx: bool = False) -> pd.DataFrame:
-    """Return a copy of prices with Open/High/Low/Close in EUR, plus an `fx_rate` column.
-
-    Each stock date uses the last cached FX rate strictly before that date (or on it,
-    if same_day_fx=True). Never a later one. Rows with no prior rate get NaN prices.
-    Volume is left unchanged.
-    """
-    currency = currency_for(ticker)
-    out = prices.copy()
-    if currency == "EUR":
-        out["fx_rate"] = 1.0
-        return out
-
-    fx = load_fx(currency)
-    if fx is None or fx.empty:
-        raise RuntimeError(f"No cached FX for {currency}; run the FX loader first")
-
-    left = out.reset_index().rename(columns={out.index.name or "index": "date"})
-    merged = pd.merge_asof(
-        left.sort_values("date"),
-        fx["rate"].rename("fx_rate").reset_index().sort_values("date"),
-        on="date",
-        direction="backward",
-        allow_exact_matches=same_day_fx,
-    ).set_index("date")
-
-    for column in PRICE_FIELDS:
-        if column in merged.columns:
-            merged[column] = merged[column] / merged["fx_rate"]
-    return merged
 
 
 def fx_summary(fx: pd.DataFrame) -> dict:
@@ -130,7 +95,27 @@ def fx_summary(fx: pd.DataFrame) -> dict:
     }
 
 
-def write_fx_metadata(payload: dict) -> Path:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    FX_METADATA_PATH.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    return FX_METADATA_PATH
+def run_fx_step(currencies: list[str] | None = None, full_refresh: bool = False) -> dict[str, dict]:
+    """Update cached FX rates and merge their entries into data/fx_metadata.json."""
+    entries: dict[str, dict] = {}
+    for currency in currencies or list(FX_PAIRS):
+        pair = FX_PAIRS[currency]
+        print(f"  fx {currency} ({pair})", flush=True)
+        try:
+            fx = update_fx(currency, full_refresh=full_refresh)
+            entries[currency] = {"pair": pair, "status": "ok", **fx_summary(fx)}
+        except Exception as exc:  # keep going so one pair does not stop the run
+            entries[currency] = {"pair": pair, "status": "error", "error": str(exc)}
+
+    metadata = _load_json(FX_METADATA_PATH)
+    _write_json(
+        FX_METADATA_PATH,
+        {
+            "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "requested_start": FX_START_DATE,
+            "fx_directory": "data/fx",
+            "rate_definition": "units of currency per 1 EUR; EUR price = local price / rate",
+            "currencies": metadata.get("currencies", {}) | entries,
+        },
+    )
+    return entries
