@@ -1,0 +1,2080 @@
+{
+  "generated_at": "2026-12-21T10:45:07+00:00",
+  "price_directory": "data/eur_prices",
+  "fx_rule": "row dated t uses the last FX close dated strictly before t",
+  "returns_column": "Adj Close (total return, EUR)",
+  "sizing_column": "Close Unadjusted (traded price, EUR)",
+  "tickers_count": 230,
+  "tickers": {
+    "AI.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "NOVO-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "AC.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AIR.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MT.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "CS.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BNP.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EN.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BVI.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "CAP.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "CA.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ACA.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BN.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "DSY.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "FGR.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ENGI.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EL.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ERF.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ENX.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "RMS.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "KER.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "OR.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "LR.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MC.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ML.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ORA.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "RI.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "PUB.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "RNO.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SAF.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SGO.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SAN.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SU.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "GLE.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "STLAP.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "STMPA.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "HO.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "TTE.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "URW.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2023-04-14",
+      "last_date": "2026-12-18",
+      "rows": 942,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "VIE.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "DG.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ADP.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ADYEN.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2018-06-13",
+      "last_date": "2026-12-18",
+      "rows": 2183,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AGN.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "A5G.IR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AKRBP.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "AKZA.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AD.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ARGX.BR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ASM.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ASML.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ASRNL.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2016-06-10",
+      "last_date": "2026-12-18",
+      "rows": 2696,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BIRG.IR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BESI.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BIM.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "CPR.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "DIE.BR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "DNB.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "DSFIR.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2023-04-18",
+      "last_date": "2026-12-18",
+      "rows": 940,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EDEN.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EDP.LS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EDPR.LS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ENEL.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ENI.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EQNR.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "RACE.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2016-01-04",
+      "last_date": "2026-12-18",
+      "rows": 2788,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "FBK.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "GALP.LS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "GBLB.BR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "G.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "HAVAS.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2024-12-16",
+      "last_date": "2026-12-18",
+      "rows": 513,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "HEIA.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "INGA.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ISP.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "INW.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-06-22",
+      "last_date": "2026-12-18",
+      "rows": 2925,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "IPN.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "JMT.LS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "KBC.BR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "KRZ.IR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "KRX.IR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "PHIA.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "KOG.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "KPN.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "LDO.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MB.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MONC.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MOWI.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "NN.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "NHY.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "PST.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-10-27",
+      "last_date": "2026-12-18",
+      "rows": 2834,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "PRX.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2019-09-11",
+      "last_date": "2026-12-18",
+      "rows": 1864,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "PRY.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "REC.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2026-07-17",
+      "last_date": "2026-11-24",
+      "rows": 93,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "RYA.IR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "DIM.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SRG.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SW.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "STLAM.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "TEL.OL": {
+      "status": "ok",
+      "currency": "NOK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3007,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "TEN.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "TRN.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UCB.BR": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UCG.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "VIV.PA": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3064,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "WKL.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ABN.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-11-20",
+      "last_date": "2026-12-18",
+      "rows": 2836,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "EXO.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2022-08-12",
+      "last_date": "2026-12-18",
+      "rows": 1114,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "IMCD.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "RAND.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "REN.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SHELL.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3063,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UMG.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2021-09-21",
+      "last_date": "2026-12-18",
+      "rows": 1345,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UNA.AS": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2020-12-04",
+      "last_date": "2026-12-18",
+      "rows": 1548,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ACS.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ACX.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AMS.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ANA.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ANE.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2021-07-02",
+      "last_date": "2026-12-18",
+      "rows": 1400,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BBVA.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BKT.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "CABK.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "CLNX.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-05-07",
+      "last_date": "2026-12-18",
+      "rows": 2976,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "COL.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AENA.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-02-11",
+      "last_date": "2026-12-18",
+      "rows": 3034,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ELE.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ENG.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "FDR.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "FER.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "GRF.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "IAG.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "IBE.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "IDR.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ITX.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "LOG.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MAP.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MRL.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "MTS.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "NTGY.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "PUIG.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2024-05-03",
+      "last_date": "2026-12-18",
+      "rows": 674,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "RED.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "REP.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ROVI.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SAB.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SAN.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SCYR.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SLR.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "TEF.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3062,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UNI.MC": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2017-06-30",
+      "last_date": "2026-12-18",
+      "rows": 2423,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "A2A.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AMP.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AVIO.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-07-31",
+      "last_date": "2026-12-18",
+      "rows": 2896,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "AZM.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BGN.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BMED.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BMPS.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BAMI.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BPE.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BC.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "BZU.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "FCT.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "HER.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "IG.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2016-11-07",
+      "last_date": "2026-12-18",
+      "rows": 2571,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "LTMC.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2023-05-03",
+      "last_date": "2026-12-18",
+      "rows": 923,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "NEXI.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2019-04-18",
+      "last_date": "2026-12-18",
+      "rows": 1950,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "PIRC.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2017-10-04",
+      "last_date": "2026-12-18",
+      "rows": 2339,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SPM.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "STMMI.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "TPRO.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2022-02-15",
+      "last_date": "2026-12-18",
+      "rows": 1232,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "TIT.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UNI.MI": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3043,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "ABB.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ADDT-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ALFA.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ASSA-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "AZN.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ATCO-A.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "BOL.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "EPI-A.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2018-06-18",
+      "last_date": "2026-12-18",
+      "rows": 2138,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "EQT.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2019-09-24",
+      "last_date": "2026-12-18",
+      "rows": 1821,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ERIC-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ESSITY-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2017-06-15",
+      "last_date": "2026-12-18",
+      "rows": 2393,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "EVO.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-03-20",
+      "last_date": "2026-12-18",
+      "rows": 2956,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SHB-A.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "HM-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "HEXA-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "INDU-C.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "INVE-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "LIFCO-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "NIBE-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "NDA-SE.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SAAB-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SAND.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SCA-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SEB-A.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SKA-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SKF-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "SWED-A.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "TEL2-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "TELIA.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "VOLV-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "MAERSK-A.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "MAERSK-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ALSYDB.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "AMBU-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "CARL-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "COLO-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "DANSKE.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "DEMANT.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "DSV.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "FLS.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "GMAB.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "GN.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ISS.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "JYSK.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "NKT.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "NDA-DK.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "NSIS-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "PNDORA.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ROCK-B.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "RBREW.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "TRYG.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "VWS.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ZEAL.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 2993,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ORSTED.CO": {
+      "status": "ok",
+      "currency": "DKK",
+      "first_date": "2016-06-09",
+      "last_date": "2026-12-18",
+      "rows": 2638,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "ATCO-B.ST": {
+      "status": "ok",
+      "currency": "SEK",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3010,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 5
+    },
+    "KNEBV.HE": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "NOKIA.HE": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "NDA-FI.HE": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "SAMPO.HE": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    },
+    "UPM.HE": {
+      "status": "ok",
+      "currency": "EUR",
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-18",
+      "rows": 3009,
+      "rows_without_fx": 0,
+      "max_fx_lag_days": 0
+    }
+  }
+}
