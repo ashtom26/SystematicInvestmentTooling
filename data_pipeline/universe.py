@@ -17,6 +17,7 @@ from mapping.indexes.omxn_40 import get_omxn40_tickers
 from mapping.indexes.omxs_30 import get_omxs30_tickers
 
 UNIVERSE_PATH = PROJECT_ROOT / "mapping" / "stock_universe.py"
+MAX_DROP_FRACTION = 0.2  # an index losing more of its stored tickers in one scrape is treated as a failed scrape
 
 INDEX_BUILDERS: dict[str, Callable[[], list[str]]] = {
     "CAC 40": get_cac40_tickers,
@@ -56,15 +57,25 @@ def write_universe(universe: dict[str, list[str]]) -> Path:
     return UNIVERSE_PATH
 
 
-def run_universe_step(indexes: list[str] | None = None) -> dict[str, list[str]]:
+def run_universe_step(indexes: list[str] | None = None, max_drop: float = MAX_DROP_FRACTION) -> dict[str, list[str]]:
     """Re-scrape the given indices (all by default) and rewrite stock_universe.py.
 
-    Indices not re-scraped keep their current lists.
+    Indices not re-scraped keep their current lists. Ticker validation treats any Yahoo
+    error as "no prices", so a throttled run can mark valid tickers as excluded. If an
+    index would lose more than `max_drop` of its stored tickers, nothing is rewritten and a
+    RuntimeError is raised: check the scrape, then rerun (or pass a larger max_drop).
     """
     current = load_universe()
     for name in indexes or list(INDEX_BUILDERS):
         print(f"  universe {name}", flush=True)
-        current[name] = INDEX_BUILDERS[name]()
+        tickers = INDEX_BUILDERS[name]()
+        lost = set(current.get(name, [])) - set(tickers)
+        if current.get(name) and len(lost) > max_drop * len(current[name]):
+            raise RuntimeError(
+                f"{name}: {len(lost)} of {len(current[name])} stored tickers missing from the new scrape "
+                f"({sorted(lost)[:10]}...); stock_universe.py not rewritten"
+            )
+        current[name] = tickers
 
     ordered = {name: current[name] for name in INDEX_BUILDERS if name in current}
     ordered |= {name: tickers for name, tickers in current.items() if name not in ordered}

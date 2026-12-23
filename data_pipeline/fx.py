@@ -62,12 +62,19 @@ def download_fx(currency: str, start: str, end: str) -> pd.DataFrame:
 
 
 def update_fx(currency: str, end: date | None = None, full_refresh: bool = False) -> pd.DataFrame:
-    """Create or extend the cached rates for a currency, and return them."""
+    """Create or extend the cached rates for a currency, and return them.
+
+    Raises RuntimeError, leaving the cache unchanged, if a full download returns nothing
+    while rates are already cached.
+    """
     stop = end_exclusive(end)  # completed bars only, as for prices
-    existing = None if full_refresh else load_fx(currency)
+    stored = load_fx(currency)
+    existing = None if full_refresh else stored
 
     if existing is None or existing.empty:
         combined = download_fx(currency, FX_START_DATE, stop)
+        if combined.empty and stored is not None and not stored.empty:
+            raise RuntimeError(f"EUR{currency}: Yahoo returned no data; cached rates kept")
     else:
         start = (existing.index.max() - timedelta(days=REFETCH_DAYS)).date().isoformat()
         new = download_fx(currency, start, stop)

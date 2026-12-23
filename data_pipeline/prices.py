@@ -166,9 +166,14 @@ def update_raw_prices(
         incremental   overlap verified, new rows appended
         refresh       the file schema was outdated, or the overlap changed (new dividend
                       or split, or a Yahoo revision), so the whole history was re-downloaded
+
+    Raises RuntimeError, leaving the stored file unchanged, if Yahoo returns no data for a
+    ticker that already has stored prices (a failed request, or a delisting that removed
+    the history on Yahoo's side).
     """
     stop = end_exclusive(end)
-    existing = None if full_refresh else load_raw_prices(ticker)
+    stored = load_raw_prices(ticker)
+    existing = None if full_refresh else stored
 
     if existing is None or existing.empty:
         prices, action = download_raw_prices(ticker, START_DATE, stop), "full"
@@ -183,6 +188,8 @@ def update_raw_prices(
         else:
             prices, action = download_raw_prices(ticker, START_DATE, stop), "refresh"
 
+    if prices.empty and stored is not None and not stored.empty:
+        raise RuntimeError(f"{ticker}: Yahoo returned no data ({action}); stored prices kept")
     save_raw_prices(ticker, prices)
     return prices, action
 
