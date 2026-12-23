@@ -45,7 +45,8 @@ The first step starts from the one-step-ahead variance at the end of the trainin
 - **Inclusion rules:**
   - *Coverage:* at least 98% of the window has a return. Otherwise the stock has data outages.
   - *Full span:* data starts and ends within $K$ dates of the window edges. Otherwise a late listing would cut the window for every stock; Aena, listed in February 2015, is one example.
-  - *Breaks:* no single-day $|r_{i,t}| > 0.5$ (about ±40% in price). Larger moves are usually unadjusted corporate events, and they break the GARCH fit.
+  - *Breaks:* returns across a listed corporate-action break (`mapping/corporate_action_breaks.py`) are set to NaN, and those days are dropped. Otherwise, no single-day $|r_{i,t}| > 0.5$ (about ±40% in price): larger moves are usually unadjusted corporate events, and they break the GARCH fit.
+  - *Stationarity:* after the fit, persistence $\alpha + \beta + \gamma/2 < 0.999$ and a converged optimizer. Otherwise the simulated variance does not revert over a multi-year horizon (`model.unstable`).
 
 ## Validation (2023–2026 holdout)
 
@@ -57,22 +58,22 @@ $$
 
 where $M$ is the number of paths. A well-calibrated model has $\bar u \approx 0.5$, coverage of the 90% band $\approx 0.90$ and coverage of the 50% band $\approx 0.50$.
 
-Results for 197 stocks, 2,055 training days, 1,018 holdout days, 500 paths and block length 5:
+Results for 194 stocks, 2,049 training days, 1,017 holdout days, 500 paths and block length 5:
 
 | Metric | Target | Result |
 |---|---|---|
 | Mean PIT $\bar u$ | 0.50 | 0.511 |
 | Coverage, 5–95% band | 0.90 | 0.931 |
-| Coverage, 25–75% band | 0.50 | 0.533 |
+| Coverage, 25–75% band | 0.50 | 0.532 |
 | Simulated / realized volatility, per stock (median) | 1.0 | 1.15 |
-| Simulated / realized volatility, equal-weight average | 1.0 | 1.44 (0.0112 vs 0.0078 daily) |
+| Simulated / realized volatility, equal-weight average | 1.0 | 1.37 (0.0107 vs 0.0078 daily) |
 
 An earlier version, which differed only in not demeaning the residuals, was stable across seeds (1, 2, 3) and block lengths (1, 5, 20). Its 90% coverage stayed within 0.926–0.928.
 
 **Interpretation.**
 - **Location** is close to calibrated. $\bar u > 0.5$ because 2023–2026 had a positive drift, while the simulation assumes none.
 - **Per-stock bands are slightly too wide.** Simulated volatility is about 15% above realized. The training window includes 2020 and 2022, and the GARCH variance reverts to that higher long-run level.
-- **Portfolio volatility is overstated much more** (+44% against +15%). Resampled crisis days from 2020 carry high cross-stock correlation, so the simulated dependence is stronger than in 2023–2026. Keep this in mind for portfolio-level risk.
+- **Portfolio volatility is overstated much more** (+37% against +15%). Resampled crisis days from 2020 carry high cross-stock correlation, so the simulated dependence is stronger than in 2023–2026. Keep this in mind for portfolio-level risk.
 - This is one realization of about 3.5 years, so it is a sanity check rather than a proof.
 
 ## Parameters
@@ -81,6 +82,7 @@ An earlier version, which differed only in not demeaning the residuals, was stab
 |---|---|---|
 | `min_coverage` | 0.98 | Minimum share of the window with a return |
 | `max_abs_log_return` | 0.5 | Single-day break threshold |
+| `MAX_PERSISTENCE` | 0.999 | Fits at or above this persistence are dropped |
 | `demean` | True | Remove each stock's training drift from the residuals |
 | `MAX_FILL_DAYS` ($K$) | 5 | Longest run of missing dates bridged by carry-forward |
 | `block_length` ($L$) | 1 | Length of residual-day blocks; 1 = i.i.d. days |
@@ -90,9 +92,9 @@ An earlier version, which differed only in not demeaning the residuals, was stab
 ## Limitations
 
 - **Constant parameters.** GARCH parameters are fixed over the training window. Regime changes are not modelled.
-- **Cross-stock dependence is overstated.** Whole days are resampled, so 2020 crisis days, with very high correlation, appear in every path at their historical frequency. Equal-weight volatility is 44% too high on the holdout, against 15% per stock. Portfolio risk and diversification are therefore pessimistic. Possible fixes: DCC-GARCH for time-varying correlation, a training window without 2020, or rescaling paths to a target volatility.
+- **Cross-stock dependence is overstated.** Whole days are resampled, so 2020 crisis days, with very high correlation, appear in every path at their historical frequency. Equal-weight volatility is 37% too high on the holdout, against 15% per stock. Portfolio risk and diversification are therefore pessimistic. Possible fixes: DCC-GARCH for time-varying correlation, a training window without 2020, or rescaling paths to a target volatility.
 - **Survivorship bias.** The universe is today's index members, so failed or delisted companies are missing. Simulated returns inherit this upward bias.
-- **Excluded stocks.** Stocks with incomplete data or breaks are dropped (`model.excluded`, `model.flagged`). This narrows the universe.
+- **Excluded stocks.** Stocks with incomplete data, unlisted breaks or non-stationary fits are dropped (`model.excluded`, `model.flagged`, `model.unstable`). This narrows the universe.
 - **Holiday zeros.** When one exchange is closed, its stocks carry the last price, a zero return. That is about 2.5% of training returns and 2.0% of holdout returns. These zeros lower the fitted volatility slightly and break the joint day structure: a resampled day pairs a zero for one market with real moves for others. Not corrected.
 - **Single fit, not walk-forward.** `build_fhs` fits once on the whole training window. For a backtest that rebalances over time, refit on data up to each rebalance date only (an expanding or rolling window). Using one model fitted on later data is look-ahead.
 - **Calibration only.** The validation checks marginal calibration of each stock. It does not test portfolio-level results, which need their own backtest.

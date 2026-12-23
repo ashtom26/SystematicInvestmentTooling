@@ -33,7 +33,7 @@ print(f"{len(tickers)} tickers from {list(chosen)}")
 # %% Fit on the training window only
 model = build_fhs(tickers, TRAIN_START, TRAIN_END)
 print(f"fitted {len(model.tickers)} stocks on {model.train_start.date()} -> {model.train_end.date()}")
-print(f"excluded (coverage): {len(model.excluded)} | flagged (breaks): {model.flagged}")
+print(f"excluded (coverage): {len(model.excluded)} | flagged (breaks): {model.flagged} | unstable fits: {model.unstable}")
 
 # %% Simulate and save
 realized = realized_returns(model.tickers, TEST_START, TEST_END)

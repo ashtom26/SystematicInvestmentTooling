@@ -29,18 +29,20 @@ import pandas as pd
 from arch import arch_model
 
 from data_pipeline.eur_prices import load_eur_prices
+from mapping.corporate_action_breaks import CORPORATE_ACTION_BREAKS
 
 RETURN_COLUMN = "Adj Close"  # EUR total-return basis from data/eur_prices (dividends included)
 
 SCALE = 100.0  # arch is more stable with returns in percent
 MAX_FILL_DAYS = 5  # longest run of missing dates bridged by carrying the last price forward
 MAX_ABS_LOG_RETURN = 0.5  # single-day moves above this (about ±40% in price) are treated as breaks
+MAX_PERSISTENCE = 0.999  # GJR alpha + beta + gamma / 2 at or above this is treated as non-stationary
 
 
 @dataclass
 class FHSModel:
     tickers: list[str]
-    params: pd.DataFrame  # index: tickers; columns: omega, alpha, gamma, beta, nu (percent units)
+    params: pd.DataFrame  # index: tickers; omega, alpha, gamma, beta, nu (percent units), persistence, converged
     std_resid: np.ndarray  # T x N standardized residuals, aligned on the training dates
     last_sigma2: np.ndarray  # N, conditional variance on the last training day (percent^2)
     last_eps: np.ndarray  # N, last training residual (percent)
@@ -48,6 +50,7 @@ class FHSModel:
     train_end: pd.Timestamp
     excluded: list[str] = field(default_factory=list)  # tickers dropped for incomplete data
     flagged: list[str] = field(default_factory=list)  # tickers dropped for a suspected break
+    unstable: list[str] = field(default_factory=list)  # tickers dropped for a non-stationary or failed fit
 
 
 def eur_returns_frame(tickers: list[str], start: str, end: str) -> pd.DataFrame:
@@ -56,7 +59,8 @@ def eur_returns_frame(tickers: list[str], start: str, end: str) -> pd.DataFrame:
     Reads data/eur_prices (run the data pipeline first). Exchanges close on different
     holidays, so a stock's price is carried forward over up to MAX_FILL_DAYS missing dates.
     Those days show a zero return. Longer gaps stay NaN. The first return in the window
-    uses the last price before `start`, which is past data.
+    uses the last price before `start`, which is past data. Returns that span a listed
+    corporate-action break (mapping/corporate_action_breaks.py) are NaN.
     """
     closes = {}
     for ticker in tickers:
@@ -65,7 +69,11 @@ def eur_returns_frame(tickers: list[str], start: str, end: str) -> pd.DataFrame:
             continue
         closes[ticker] = prices[RETURN_COLUMN]
     close = pd.DataFrame(closes).sort_index().ffill(limit=MAX_FILL_DAYS)
-    return np.log(close).diff().loc[start:end]
+    returns = np.log(close).diff()
+    for ticker, dates in CORPORATE_ACTION_BREAKS.items():
+        if ticker in returns.columns:  # the first return of each new segment spans the break
+            returns.loc[returns.index.isin(pd.DatetimeIndex(dates)), ticker] = np.nan
+    return returns.loc[start:end]
 
 
 def fit_fhs(returns: pd.DataFrame, demean: bool = True) -> FHSModel:
@@ -95,6 +103,8 @@ def fit_fhs(returns: pd.DataFrame, demean: bool = True) -> FHSModel:
                 "gamma": result.params["gamma[1]"],
                 "beta": result.params["beta[1]"],
                 "nu": result.params["nu"],
+                "persistence": result.params["alpha[1]"] + result.params["beta[1]"] + result.params["gamma[1]"] / 2,
+                "converged": result.convergence_flag == 0,
             }
         )
         z = resid / cond_vol
@@ -128,9 +138,13 @@ def build_fhs(
        A late listing would otherwise cut the start of the window for every stock.
        Failures of 1 or 2 are recorded in `model.excluded`.
     3. Breaks: any single-day |log return| above `max_abs_log_return`. These are usually
-       unadjusted corporate events. Recorded in `model.flagged`.
+       unadjusted corporate events. Recorded in `model.flagged`. Days of listed breaks are
+       already NaN (eur_returns_frame), so they do not trigger this check.
+    4. Stationarity: after the fit, persistence alpha + beta + gamma / 2 below MAX_PERSISTENCE
+       and a converged optimizer. Otherwise the simulated variance does not revert over long
+       horizons. Recorded in `model.unstable` and removed from the model.
 
-    Days where a kept ticker is still missing are dropped.
+    Days where a kept ticker is still missing (including listed break days) are dropped.
     """
     frame = eur_returns_frame(tickers, start, end)
     coverage = frame.notna().mean()
@@ -148,8 +162,14 @@ def build_fhs(
         raise ValueError(f"No complete return data for {start} to {end}")
 
     model = fit_fhs(returns, demean=demean)
-    model.excluded = excluded
-    model.flagged = flagged
+    stable = (model.params["persistence"] < MAX_PERSISTENCE) & model.params["converged"]
+    keep = np.flatnonzero(stable.to_numpy())
+    model.tickers = [model.tickers[i] for i in keep]
+    model.params = model.params.iloc[keep]
+    model.std_resid = model.std_resid[:, keep]
+    model.last_sigma2, model.last_eps = model.last_sigma2[keep], model.last_eps[keep]
+    model.excluded, model.flagged = excluded, flagged
+    model.unstable = stable.index[~stable].tolist()
     return model
 
 
