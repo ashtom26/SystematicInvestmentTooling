@@ -10,7 +10,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from watermark.watermark import watermark_pdf
+from tooling.watermark.watermark import watermark_pdf
 
 INPUT_PDF = Path(r"C:\Users\thoma\Downloads\passeport_murit.pdf")  # overridden by the first command-line argument
 OUTPUT_PDF = None  # None = "<input>_filigrane.pdf" next to the input
