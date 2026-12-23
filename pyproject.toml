@@ -29,6 +29,10 @@ modeling = [
     "torch",
     "xlstm>=2.0.6",
 ]
+watermark = [
+    "pillow>=13.0.0",
+    "pypdfium2>=5.16.0",
+]
 
 [tool.uv.sources]
 torch = { index = "pytorch-cu128" }
