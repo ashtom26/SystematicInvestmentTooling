@@ -2,14 +2,16 @@
 
 Rows are (ticker, date) pairs on each stock's own trading days, stored ticker by ticker in
 date order, so that the rows of one stock are contiguous (sequence models slice windows).
-Rows with a missing feature (EWMA/RSI warm-up) are dropped.
+Rows with a missing feature (EWMA/RSI warm-up) are dropped; `position` counts rows since the
+last dropped one, so a window never spans the warm-up gap after a corporate-action break.
 
 Targets, at row t of a stock with log Adj Close p and daily log returns r:
     fwd_ret_{h}d   p_{t+h} - p_t, minus its cross-sectional mean on date t if demean_returns
     fwd_vol_{h}d   sqrt(sum_{k=1..h} r_{t+k}^2)
 Targets use the rows kept by features_engineer.clean_prices and never span a corporate-action
-break (mapping/corporate_action_breaks.py). target_end is the date of row t+h; training code
-uses it to purge rows whose target overlaps a later validation or test window. With
+break (mapping/corporate_action_breaks.py). target_end is the date of row t+h. Demeaning and
+ranking mix all stocks of a date, so purging uses the latest target_end on the row's date
+(Dataset.labelled): no training label depends on a return inside a later window. With
 DataConfig.end set, targets that end after `end` are masked.
 
 return_transform="rank" trains on the cross-sectional normal score of fwd_ret,
@@ -62,13 +64,16 @@ class Dataset:
     dates: np.ndarray  # (n,) datetime64[ns]
     tickers: np.ndarray  # (n,) str
     target_end: np.ndarray  # (n,) datetime64[ns], NaT where unknown
-    position: np.ndarray  # (n,) index of the row within its ticker's block
+    position: np.ndarray  # (n,) rows of the same ticker since its last dropped row (window length available)
     feature_names: list[str]
     target_names: list[str]
     calendar: pd.DatetimeIndex = field(init=False)
+    date_target_end: np.ndarray = field(init=False)  # (n,) latest target_end among the row's date
 
     def __post_init__(self) -> None:
         self.calendar = pd.DatetimeIndex(np.unique(self.dates))
+        ends = pd.Series(self.target_end).groupby(self.dates).transform("max")
+        self.date_target_end = ends.to_numpy("datetime64[ns]")
 
     def rows_between(self, start, end) -> np.ndarray:
         """Row numbers with start <= date <= end."""
@@ -76,9 +81,13 @@ class Dataset:
         return np.flatnonzero((self.dates >= start) & (self.dates <= end))
 
     def labelled(self, rows: np.ndarray, before) -> np.ndarray:
-        """Rows whose targets are all known and end strictly before `before` (purging)."""
+        """Rows whose targets are all known and whose date's targets all end strictly before `before`.
+
+        The cross-sectional demeaning and rank transform make a row's label depend on every
+        stock of its date, so the purge uses the latest target_end on that date.
+        """
         known = ~np.isnan(self.Y[rows]).any(axis=1)
-        ends_before = self.target_end[rows] < np.datetime64(pd.Timestamp(before))
+        ends_before = self.date_target_end[rows] < np.datetime64(pd.Timestamp(before))
         return rows[known & ends_before]
 
     def frame(self, rows: np.ndarray, predictions: np.ndarray) -> pd.DataFrame:
@@ -149,7 +158,8 @@ def load_dataset(config: DataConfig | None = None) -> Dataset:
             continue
         block = features[config.features].join(_targets(prices, config.horizon, ticker)[[*targets, "target_end"]])
         block = block.loc[(block.index >= start) & ((block.index <= end) if end is not None else True)]
-        block = block.dropna(subset=config.features)
+        complete = block[config.features].notna().all(axis=1)
+        block = block.assign(run=(~complete).cumsum())[complete]  # a new run starts after every dropped row
         if end is not None:  # no target may use prices after `end`
             block.loc[block["target_end"] > end, [*targets, "target_end"]] = np.nan
         block.insert(0, "ticker", ticker)
@@ -168,7 +178,7 @@ def load_dataset(config: DataConfig | None = None) -> Dataset:
         if config.return_transform == "rank":
             panel[col] = _normal_scores(panel[col])
 
-    position = panel.groupby("ticker", sort=False).cumcount().to_numpy()
+    position = panel.groupby(["ticker", "run"], sort=False).cumcount().to_numpy()
     return Dataset(
         config=config,
         X=panel[config.features].to_numpy(np.float32),

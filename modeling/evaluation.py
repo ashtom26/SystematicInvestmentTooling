@@ -51,9 +51,11 @@ def rank_ic_by_date(predictions: pd.DataFrame, target: str) -> pd.Series:
 def newey_west_tstat(series: pd.Series, lags: int) -> float:
     """t-statistic of the mean with a Newey-West (Bartlett) standard error.
 
-    Daily ICs of h-day targets share h - 1 days of returns, so they are autocorrelated up to
-    lag h - 1; lags = h - 1 accounts for it. Uses every date, unlike subsampling every h-th
-    date, whose result depends on the starting offset.
+    Daily ICs of h-day targets share up to h - 1 days of returns, so they are autocorrelated.
+    summarize uses lags = 2h: with only h - 1 lags the Bartlett weights shrink the large
+    low-lag autocovariances and understate the variance (0.209 vs 0.222 for the default
+    LightGBM run; 3h lags give 0.218). Uses every date, unlike subsampling every h-th date,
+    whose result depends on the starting offset.
     """
     x = series.to_numpy(float)
     n = len(x)
@@ -67,7 +69,7 @@ def newey_west_tstat(series: pd.Series, lags: int) -> float:
 def summarize(predictions: pd.DataFrame, targets: list[str], horizon: int) -> dict[str, dict]:
     """Per target: rank IC statistics, Pearson correlation and RMSE on labelled rows.
 
-    The rank IC t-statistic is Newey-West with horizon - 1 lags (overlapping targets).
+    The rank IC t-statistic is Newey-West with 2 * horizon lags (overlapping targets).
     """
     out = {}
     for target in targets:
@@ -79,7 +81,7 @@ def summarize(predictions: pd.DataFrame, targets: list[str], horizon: int) -> di
             "rank_ic_mean": float(ic.mean()) if len(ic) else float("nan"),
             "rank_ic_std": float(ic.std()) if len(ic) > 1 else float("nan"),
             "rank_ic_hit_rate": float((ic > 0).mean()) if len(ic) else float("nan"),
-            "rank_ic_tstat": newey_west_tstat(ic, horizon - 1),
+            "rank_ic_tstat": newey_west_tstat(ic, 2 * horizon),
             "pearson": float(labelled.corr().iloc[0, 1]) if len(labelled) > 1 else float("nan"),
             "rmse": float(np.sqrt(((labelled.iloc[:, 0] - labelled.iloc[:, 1]) ** 2).mean())),
         }

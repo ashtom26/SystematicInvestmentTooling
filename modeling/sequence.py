@@ -1,8 +1,8 @@
 """Shared training loop for sequence models (xLSTM, Mamba) on CPU.
 
 A sample is the window of the last `lookback` feature vectors of one stock, ending at row t
-(its own trading days only), and its targets at t. A row needs `lookback - 1` earlier rows
-of the same stock; rows without them get NaN predictions.
+(its own trading days only), and its targets at t. A row needs `lookback - 1` consecutive
+earlier rows of the same stock (Dataset.position); rows without them get NaN predictions.
 
 Network: Linear(features -> d_model) -> backbone (B, L, d) -> LayerNorm -> last step ->
 Dropout -> Linear(d -> n_targets). Features and targets are standardized with training-row

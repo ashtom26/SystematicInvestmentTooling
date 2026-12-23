@@ -5,9 +5,10 @@ predict for row numbers, save to a folder. Rows are passed rather than sliced fr
 that sequence models can look back before the first training date; features at or before
 a row's date are always known at that date.
 
-Leakage control (purging): a training row is kept only if its target window ends strictly
-before the validation window starts, and a validation row only if its target ends strictly
-before the test window starts. With 5-day targets this drops the last 5 rows before each cut.
+Leakage control (purging): a training row is kept only if the targets of its date (all
+stocks: demeaning and ranking mix them) end strictly before the validation window starts,
+and a validation row only if they end strictly before the test window starts. With 5-day
+targets this drops the last 5-7 dates before each cut (exchange holidays differ).
 """
 
 from __future__ import annotations

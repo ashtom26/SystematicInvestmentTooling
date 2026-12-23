@@ -25,12 +25,12 @@ These scores bound the influence of outliers and match the rank-IC objective. Ev
 
 ## Purging
 
-Let $\tau_{i,t}$ be the date of row $t+h$ of stock $i$, i.e. when its target is known. With validation and test windows starting at $t_v < t_s$:
+Let $\tau_{i,t}$ be the date of row $t+h$ of stock $i$, i.e. when its target is known, and $\tau_t = \max_j \tau_{j,t}$ over the stocks of date $t$. Demeaning and the rank transform make every label of date $t$ depend on all of them, so with validation and test windows starting at $t_v < t_s$:
 
-- a training row is kept iff $\tau_{i,t} < t_v$;
-- a validation row is kept iff $\tau_{i,t} < t_s$.
+- a training row is kept iff $\tau_t < t_v$;
+- a validation row is kept iff $\tau_t < t_s$.
 
-No training target therefore overlaps a validation or test date. With $h = 5$, this drops the last 5 days before each cut.
+No training label therefore depends on a validation or test return. With $h = 5$, this drops the last 5 days before each cut, occasionally 6–7 when exchange holidays differ.
 
 ## Simple training
 
@@ -63,7 +63,7 @@ The main metric is the daily **rank IC**, the Spearman correlation across stocks
 
 $$\mathrm{IC}_t = \operatorname{corr}\big(\operatorname{rank}(\hat y_{\cdot,t}),\, \operatorname{rank}(y_{\cdot,t})\big).$$
 
-It is reported with its mean, its hit rate ($\mathrm{IC}_t > 0$) and a t-statistic $\bar{\mathrm{IC}} / \widehat{\mathrm{se}}$. Daily $h$-day targets share $h-1$ days, so consecutive ICs are correlated; $\widehat{\mathrm{se}}$ is the Newey–West standard error with $h-1$ lags, over all dates. (Subsampling every $h$-th date instead gave t-stats from 0.1 to 1.6 for one run, depending on the starting day.) Metrics are recomputed from the stored predictions whenever a cached run is loaded. Pearson correlation and RMSE are also reported. Dates with fewer than 10 stocks are skipped.
+It is reported with its mean, its hit rate ($\mathrm{IC}_t > 0$) and a t-statistic $\bar{\mathrm{IC}} / \widehat{\mathrm{se}}$. Daily $h$-day targets share $h-1$ days, so consecutive ICs are correlated; $\widehat{\mathrm{se}}$ is the Newey–West standard error with $2h$ lags, over all dates ($h-1$ lags understate it; see `documents/experiments.md`). (Subsampling every $h$-th date instead gave t-stats from 0.1 to 1.6 for one run, depending on the starting day.) Metrics are recomputed from the stored predictions whenever a cached run is loaded. Pearson correlation and RMSE are also reported. Dates with fewer than 10 stocks are skipped.
 
 ## Adding a model
 
@@ -75,7 +75,7 @@ def predict(self, data: Dataset, rows: np.ndarray) -> np.ndarray: ...  # (len(ro
 def save(self, directory: Path) -> None: ...
 ```
 
-Rows are row numbers into `data.X` / `data.Y`. A sequence model can read earlier rows of the same stock: a stock's rows are contiguous and in date order. Then call:
+Rows are row numbers into `data.X` / `data.Y`. A sequence model can read earlier rows of the same stock: a stock's rows are contiguous and in date order, and `data.position` counts the rows available since the last dropped one (a window never spans the warm-up gap after a corporate-action break). Then call:
 
 ```python
 run_experiment("my_model", lambda: MyModel(cfg), cfg, data, TrainWindow(...) or WalkForwardConfig(...))
